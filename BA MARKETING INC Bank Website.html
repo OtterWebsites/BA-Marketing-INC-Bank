@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BA Marketing, Inc. — Performance Marketing Agency, Orlando</title>
+<meta name="description" content="BA Marketing, Inc. is a performance marketing agency in Orlando, Florida, specializing in PPC advertising, affiliate marketing, and organic growth strategies.">
+<style>
+  :root{
+    --navy:#13233B;          /* primary corporate navy */
+    --navy-2:#0E1B2E;
+    --ink:#1C2530;           /* body text */
+    --slate:#5A6678;         /* secondary text */
+    --slate-2:#7C8696;
+    --rule:#E2E5EA;          /* hairline rules */
+    --rule-2:#D2D7DF;
+    --paper:#FFFFFF;
+    --paper-2:#F6F7F9;       /* alternating section bg */
+    --paper-3:#EEF1F4;
+    --gold:#8A6D3B;          /* restrained brass, used sparingly */
+    --accent:#1F4E79;        /* restrained corporate blue accent */
+    --accent-ink:#163A5C;
+  }
+  /* fix accidental token */
+  :root{--gold:#8A6D3B}
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);color:var(--ink);
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;
+  }
+  .sans{font-family:"Helvetica Neue",Arial,sans-serif}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 32px}
+  a{color:inherit}
+
+  /* ---------- TOP BAR ---------- */
+  .topbar{background:var(--navy);color:#C7D0DC;font-family:"Helvetica Neue",Arial,sans-serif;font-size:.78rem;letter-spacing:.02em}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:38px}
+  .topbar a{color:#C7D0DC;text-decoration:none}
+  .topbar .right span{margin-left:22px}
+
+  /* ---------- HEADER / NAV ---------- */
+  header.site{border-bottom:1px solid var(--rule);background:var(--paper);position:sticky;top:0;z-index:50}
+  .head-in{display:flex;align-items:center;justify-content:space-between;height:84px}
+  .logo{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--navy)}
+  .logo .lmark{
+    width:46px;height:46px;border:1.5px solid var(--navy);display:flex;align-items:center;justify-content:center;
+    font-family:Georgia,serif;font-weight:700;font-size:1.1rem;color:var(--navy);letter-spacing:.02em;
+  }
+  .logo .ltext{line-height:1.15;display:flex;flex-direction:column}
+  .logo .ltext .n{display:block;font-family:Georgia,serif;font-weight:700;font-size:1.18rem;letter-spacing:.01em}
+  .logo .ltext .t{display:block;font-family:"Helvetica Neue",Arial,sans-serif;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--slate);margin-top:3px}
+  nav.main{display:flex;align-items:center;gap:34px;font-family:"Helvetica Neue",Arial,sans-serif}
+  nav.main a{text-decoration:none;color:var(--ink);font-size:.86rem;letter-spacing:.02em;padding:6px 0;position:relative}
+  nav.main a:hover{color:var(--accent)}
+  nav.main a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--accent);transition:width .2s ease}
+  nav.main a:hover::after{width:100%}
+  .nav-contact{
+    font-family:"Helvetica Neue",Arial,sans-serif;font-size:.82rem;letter-spacing:.04em;
+    border:1.5px solid var(--navy);color:var(--navy);padding:11px 22px;text-decoration:none;transition:.18s;
+  }
+  .nav-contact:hover{background:var(--navy);color:#fff}
+  .burger{display:none;border:1px solid var(--rule-2);background:none;padding:9px 12px;cursor:pointer;font-size:1rem}
+  @media(max-width:900px){nav.main,.nav-contact{display:none}.burger{display:inline-flex}}
+
+  .mnav{display:none;border-bottom:1px solid var(--rule);background:var(--paper-2);font-family:"Helvetica Neue",Arial,sans-serif}
+  .mnav.open{display:block}
+  .mnav a{display:block;padding:15px 32px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--rule);font-size:.9rem}
+
+  /* ---------- HERO ---------- */
+  .hero{background:var(--paper);border-bottom:1px solid var(--rule)}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center;padding-top:84px;padding-bottom:84px}
+  .hero .kicker{font-family:"Helvetica Neue",Arial,sans-serif;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:22px}
+  .hero h1{font-size:clamp(2.2rem,4.2vw,3.25rem);line-height:1.18;font-weight:400;color:var(--navy);letter-spacing:-.005em}
+  .hero p.lead{margin-top:26px;font-size:1.12rem;color:var(--slate);max-width:52ch}
+  .hero .actions{margin-top:36px;display:flex;gap:16px;flex-wrap:wrap}
+  .btn{font-family:"Helvetica Neue",Arial,sans-serif;font-size:.86rem;letter-spacing:.04em;padding:14px 28px;text-decoration:none;display:inline-block;transition:.18s;border:1.5px solid transparent}
+  .btn-solid{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .btn-solid:hover{background:var(--navy-2)}
+  .btn-line{border-color:var(--rule-2);color:var(--navy)}
+  .btn-line:hover{border-color:var(--navy)}
+  .hero-side{border-left:3px solid var(--navy);padding:8px 0 8px 30px}
+  .hero-side .est{font-family:"Helvetica Neue",Arial,sans-serif;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--slate-2);margin-bottom:16px}
+  .hero-side blockquote{font-size:1.22rem;line-height:1.5;color:var(--ink);font-style:italic}
+  .hero-side .src{margin-top:18px;font-family:"Helvetica Neue",Arial,sans-serif;font-size:.8rem;color:var(--slate);font-style:normal;letter-spacing:.02em}
+  @media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:44px}.hero-side{border-left:none;border-top:3px solid var(--navy);padding:26px 0 0}}
+
+  /* ---------- CREDIBILITY STRIP ---------- */
+  .credstrip{background:var(--paper-2);border-bottom:1px solid var(--rule)}
+  .credstrip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  .credstrip .item{padding:34px 28px;border-right:1px solid var(--rule)}
+  .credstrip .item:last-child{border-right:none}
+  .credstrip .v{font-family:Georgia,serif;font-size:2rem;color:var(--navy);line-height:1}
+  .credstrip .l{font-family:"Helvetica Neue",Arial,sans-serif;font-size:.8rem;color:var(--slate);margin-top:10px;letter-spacing:.02em}
+  @media(max-width:760px){.credstrip .wrap{grid-template-columns:1fr 1fr}.credstrip .item{border-bottom:1px solid var(--rule)}.credstrip .item:nth-child(odd){border-right:1px solid var(--rule)}.credstrip .item:nth-child(even){border-right:none}}
+
+  /* ---------- SECTION SHELL ---------- */
+  section{padding:88px 0}
+  .sec-head{max-width:760px}
+  .sec-kicker{font-family:"Helvetica Neue",Arial,sans-serif;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+  h2{font-size:clamp(1.7rem,3.2vw,2.3rem);font-weight:400;color:var(--navy);line-height:1.25;letter-spacing:-.005em}
+  .sec-head p{margin-top:20px;color:var(--slate);font-size:1.08rem;max-width:60ch}
+  .divider{height:1px;background:var(--rule);border:none;margin:0}
+
+  /* ---------- SERVICES ---------- */
+  .alt{background:var(--paper-2)}
+  .svc-list{margin-top:54px;border-top:1px solid var(--rule)}
+  .svc-row{display:grid;grid-template-columns:64px 1fr 2fr;gap:34px;padding:40px 0;border-bottom:1px solid var(--rule);align-items:start}
+  .svc-row .idx{font-family:Georgia,serif;font-size:1.1rem;color:var(--slate-2)}
+  .svc-row h3{font-size:1.45rem;font-weight:400;color:var(--navy);line-height:1.3}
+  .svc-row .body p{color:var(--slate);font-size:1.04rem}
+  .svc-row .body .tags{margin-top:18px;font-family:"Helvetica Neue",Arial,sans-serif;font-size:.78rem;letter-spacing:.04em;color:var(--accent-ink);text-transform:uppercase}
+  @media(max-width:820px){.svc-row{grid-template-columns:1fr;gap:14px;padding:34px 0}.svc-row .idx{font-size:.9rem;color:var(--accent)}}
+
+  /* ---------- APPROACH (text + ordered, no animation) ---------- */
+  .approach-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:54px;align-items:start}
+  .approach-grid .lead-col p{color:var(--slate);font-size:1.06rem;margin-bottom:18px}
+  .principles{counter-reset:pr}
+  .principles .p{display:grid;grid-template-columns:auto 1fr;gap:22px;padding:24px 0;border-top:1px solid var(--rule)}
+  .principles .p:last-child{border-bottom:1px solid var(--rule)}
+  .principles .p .pn{font-family:Georgia,serif;font-size:1.2rem;color:var(--navy);padding-top:2px}
+  .principles .p h4{font-family:Georgia,serif;font-size:1.16rem;font-weight:700;color:var(--ink);margin-bottom:6px}
+  .principles .p p{font-family:"Helvetica Neue",Arial,sans-serif;font-size:.95rem;color:var(--slate)}
+  @media(max-width:820px){.approach-grid{grid-template-columns:1fr;gap:40px}}
+
+  /* ---------- PROCESS ---------- */
+  .steps{margin-top:54px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--rule)}
+  .steps .st{padding:32px 26px;border-right:1px solid var(--rule)}
+  .steps .st:last-child{border-right:none}
+  .steps .st .sn{font-family:"Helvetica Neue",Arial,sans-serif;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:16px}
+  .steps .st h4{font-family:Georgia,serif;font-size:1.18rem;font-weight:400;color:var(--navy);margin-bottom:10px}
+  .steps .st p{font-family:"Helvetica Neue",Arial,sans-serif;font-size:.9rem;color:var(--slate)}
+  @media(max-width:820px){.steps{grid-template-columns:1fr 1fr}.steps .st:nth-child(odd){border-right:1px solid var(--rule)}.steps .st:nth-child(even){border-right:none}.steps .st{border-bottom:1px solid var(--rule)}}
+  @media(max-width:520px){.steps{grid-template-columns:1fr}.steps .st{border-right:none}}
+
+  /* ---------- ABOUT / COMPANY ---------- */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-top:10px}
+  .about-grid .copy p{color:var(--slate);margin-bottom:18px;font-size:1.06rem}
+  .about-card{background:var(--navy);color:#D6DEE9;padding:44px 40px}
+  .about-card h3{font-family:Georgia,serif;font-weight:400;color:#fff;font-size:1.4rem;margin-bottom:24px;line-height:1.35}
+  .about-card dl{font-family:"Helvetica Neue",Arial,sans-serif}
+  .about-card dl div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-top:1px solid rgba(255,255,255,.14);font-size:.92rem}
+  .about-card dt{color:#9FB0C4;letter-spacing:.02em}
+  .about-card dd{color:#fff;text-align:right}
+  @media(max-width:820px){.about-grid{grid-template-columns:1fr;gap:40px}}
+
+  /* ---------- CONTACT ---------- */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:48px}
+  .contact-grid h3{font-family:Georgia,serif;font-weight:400;color:var(--navy);font-size:1.3rem;margin-bottom:18px}
+  .contact-grid p{color:var(--slate);font-family:"Helvetica Neue",Arial,sans-serif;font-size:.96rem;margin-bottom:8px}
+  .contact-grid a{color:var(--accent);text-decoration:none}
+  .contact-grid address{font-style:normal;font-family:"Helvetica Neue",Arial,sans-serif;color:var(--slate);font-size:.96rem;line-height:1.9}
+  @media(max-width:820px){.contact-grid{grid-template-columns:1fr;gap:36px}}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--navy);color:#A9B6C6;font-family:"Helvetica Neue",Arial,sans-serif}
+  .foot-top{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;padding:64px 0 48px}
+  .foot-top .fbrand .fn{font-family:Georgia,serif;color:#fff;font-size:1.2rem;margin-bottom:14px}
+  .foot-top p{font-size:.92rem;line-height:1.7;max-width:38ch}
+  .foot-col h5{color:#fff;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px;font-weight:600}
+  .foot-col a{display:block;color:#A9B6C6;text-decoration:none;font-size:.92rem;margin-bottom:12px}
+  .foot-col a:hover{color:#fff}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding:24px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.8rem;color:#7E8DA0}
+  @media(max-width:820px){.foot-top{grid-template-columns:1fr;gap:34px}}
+
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="left">Orlando, Florida · Established performance marketing agency</div>
+    <div class="right sans"><span>Mon–Fri, 9:00–18:00 EST</span><span><a href="mailto:info@ba-digital-marketing.com">info@ba-digital-marketing.com</a></span></div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site">
+  <div class="wrap head-in">
+    <a class="logo" href="#top">
+      <span class="lmark">BA</span>
+      <span class="ltext"><span class="n">BA Marketing, Inc.</span><span class="t">Performance Marketing</span></span>
+    </a>
+    <nav class="main">
+      <a href="#services">Services</a>
+      <a href="#approach">Approach</a>
+      <a href="#process">Process</a>
+      <a href="#company">Company</a>
+      <a class="nav-contact" href="https://t.me/+1yHEgJ7t7Gg3ODky" target="_blank" rel="noopener">Contact Us</a>
+    </nav>
+    <button class="burger" aria-label="Menu" onclick="var m=document.getElementById('mnav');m.classList.toggle('open')">Menu</button>
+  </div>
+  <div class="mnav" id="mnav">
+    <a href="#services" onclick="document.getElementById('mnav').classList.remove('open')">Services</a>
+    <a href="#approach" onclick="document.getElementById('mnav').classList.remove('open')">Approach</a>
+    <a href="#process" onclick="document.getElementById('mnav').classList.remove('open')">Process</a>
+    <a href="#company" onclick="document.getElementById('mnav').classList.remove('open')">Company</a>
+    <a href="https://t.me/+1yHEgJ7t7Gg3ODky" target="_blank" rel="noopener" onclick="document.getElementById('mnav').classList.remove('open')">Contact Us</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Performance Marketing &amp; Affiliate Strategy</div>
+      <h1>Disciplined marketing that turns targeted traffic into measurable results.</h1>
+      <p class="lead">BA Marketing, Inc. is an Orlando-based agency helping businesses and affiliate partners acquire customers through paid advertising, affiliate strategy, and sustainable organic growth — managed with rigor and reported with transparency.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="#contact">Request a consultation</a>
+        <a class="btn btn-line" href="#services">View our services</a>
+      </div>
+    </div>
+    <aside class="hero-side">
+      <div class="est">Since establishment</div>
+      <blockquote>“We treat every campaign as a managed program — measured, reviewed, and accountable.”</blockquote>
+      <div class="src">— The principle behind our client work</div>
+    </aside>
+  </div>
+</div>
+
+<!-- CREDIBILITY STRIP -->
+<div class="credstrip">
+  <div class="wrap">
+    <div class="item"><div class="v">24</div><div class="l">Marketing specialists on staff</div></div>
+    <div class="item"><div class="v">3</div><div class="l">Core advertising platforms managed</div></div>
+    <div class="item"><div class="v">Paid &amp; organic</div><div class="l">Full-funnel coverage</div></div>
+    <div class="item"><div class="v">Data-led</div><div class="l">Decisions grounded in performance</div></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Our Services</div>
+      <h2>Four disciplines, managed as one coherent strategy.</h2>
+      <p>We combine paid acquisition, affiliate marketing, and organic growth into a single, accountable program — tailored to each client's objectives.</p>
+    </div>
+    <div class="svc-list">
+      <div class="svc-row">
+        <div class="idx">I.</div>
+        <h3>PPC Advertising</h3>
+        <div class="body">
+          <p>We create, manage, and optimize pay-per-click campaigns across Meta (Facebook and Instagram), Google, and TikTok. Our focus is generating highly targeted traffic and converting it into qualified leads and sales — including for clients who operate affiliate programs and earn commissions on completed sales and registrations.</p>
+          <div class="tags">Meta · Google · TikTok</div>
+        </div>
+      </div>
+      <div class="svc-row">
+        <div class="idx">II.</div>
+        <h3>Affiliate Marketing</h3>
+        <div class="body">
+          <p>We advise clients on building and optimizing affiliate marketing strategies, including the management of affiliate programs and the generation of affiliate income through targeted paid and organic channels. Our role is to attract the right traffic to affiliate links so commissions are maximized — whether through third-party networks or a client's own program.</p>
+          <div class="tags">Strategy · Program management</div>
+        </div>
+      </div>
+      <div class="svc-row">
+        <div class="idx">III.</div>
+        <h3>Organic Growth Strategies</h3>
+        <div class="body">
+          <p>Alongside paid advertising, we implement organic marketing to create sustainable, long-term growth. This includes search engine optimization, content marketing, and the development of a considered social media presence — unpaid traffic that supports and strengthens the results from affiliate and PPC activity.</p>
+          <div class="tags">SEO · Content · Social media</div>
+        </div>
+      </div>
+      <div class="svc-row">
+        <div class="idx">IV.</div>
+        <h3>Consultancy Engagements</h3>
+        <div class="body">
+          <p>For businesses and individuals seeking to optimize their digital marketing, we offer tailored consultancy — from setting up PPC campaigns and enhancing organic traffic strategies to providing comprehensive affiliate marketing guidance. Clients receive customized support to build efficient, well-run marketing operations.</p>
+          <div class="tags">Tailored · Customized support</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section id="approach" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Our Approach</div>
+      <h2>A data-driven practice, applied with consistency.</h2>
+      <p>Our work is built on a disciplined, evidence-based method. We continuously analyze the performance of campaigns and organic strategies, and translate that analysis into informed recommendations that improve conversion rates and outcomes.</p>
+    </div>
+    <div class="approach-grid">
+      <div class="lead-col">
+        <p>We do not rely on assumption. Every recommendation we make is grounded in measured performance, and every client engagement is structured so that results can be reviewed openly and held to account.</p>
+        <p>This is the same standard we would expect of any established professional services firm: clear scope, careful execution, and transparent reporting at every stage.</p>
+      </div>
+      <div class="principles">
+        <div class="p"><div class="pn">1.</div><div><h4>Continuous analysis</h4><p>Performance across every channel is monitored and reviewed on an ongoing basis.</p></div></div>
+        <div class="p"><div class="pn">2.</div><div><h4>Informed optimization</h4><p>Adjustments follow the evidence — targeting, budget, and messaging refined against real data.</p></div></div>
+        <div class="p"><div class="pn">3.</div><div><h4>Transparent reporting</h4><p>Clients see what is working and why, with reporting they can act on and trust.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">How We Work</div>
+      <h2>A clear path from brief to results.</h2>
+    </div>
+    <div class="steps">
+      <div class="st"><div class="sn">Stage One</div><h4>Discovery</h4><p>We learn the business, its objectives, and any affiliate structure, then define what success will look like.</p></div>
+      <div class="st"><div class="sn">Stage Two</div><h4>Build &amp; Launch</h4><p>Campaigns are established across the appropriate platforms, with targeting and creative aligned to intent.</p></div>
+      <div class="st"><div class="sn">Stage Three</div><h4>Optimize</h4><p>Performance is analyzed continuously and refined — targeting, spend, and messaging adjusted to the data.</p></div>
+      <div class="st"><div class="sn">Stage Four</div><h4>Scale</h4><p>What performs is expanded, with paid and organic activity reinforcing one another for sustainable growth.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPANY / ABOUT -->
+<section id="company" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">The Company</div>
+      <h2>An established team, accountable to its clients.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="copy">
+        <p>BA Marketing, Inc. is a performance marketing agency based in Orlando, Florida. Our team of marketing specialists manages paid advertising, affiliate strategy, and organic growth on behalf of businesses and affiliate partners.</p>
+        <p>We operate as a professional services firm: engagements are scoped clearly, work is carried out with care, and outcomes are reported transparently. Our clients range from businesses looking to monetize through affiliate programs to affiliate marketers seeking to maximize their commissions.</p>
+        <p>Whatever the engagement, our commitment is the same — to apply our experience and a data-driven method to deliver measurable, accountable results.</p>
+      </div>
+      <div class="about-card">
+        <h3>Company at a glance</h3>
+        <dl>
+          <div><dt>Headquarters</dt><dd>Orlando, Florida</dd></div>
+          <div><dt>Team</dt><dd>24 specialists</dd></div>
+          <div><dt>Disciplines</dt><dd>PPC · Affiliate · Organic</dd></div>
+          <div><dt>Platforms</dt><dd>Meta · Google · TikTok</dd></div>
+          <div><dt>Engagements</dt><dd>Managed &amp; consultancy</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Contact</div>
+      <h2>Speak with our team.</h2>
+      <p>Tell us about your objectives and we will outline how a structured, data-driven approach can support your goals. A member of our team will respond within one business day.</p>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <h3>Get in touch</h3>
+        <p>Email: <a href="mailto:info@ba-digital-marketing.com">info@ba-digital-marketing.com</a></p>
+        <p>Hours: Monday–Friday, 9:00–18:00 EST</p>
+        <p>Telegram: <a href="https://t.me/+1yHEgJ7t7Gg3ODky" target="_blank" rel="noopener">Join our Telegram</a></p>
+        <p style="margin-top:18px"><a class="btn btn-solid" href="mailto:info@ba-digital-marketing.com">Email our team</a></p>
+      </div>
+      <div>
+        <h3>Office</h3>
+        <address>
+          BA Marketing, Inc.<br>
+          7345 W Sand Lake Road<br>
+          Ste 210, Office 8159<br>
+          Orlando, FL 32819<br>
+          United States
+        </address>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap foot-top">
+    <div class="fbrand">
+      <div class="fn">BA Marketing, Inc.</div>
+      <p>A performance marketing agency in Orlando, Florida, specializing in PPC advertising, affiliate marketing, and organic growth strategies.</p>
+    </div>
+    <div class="foot-col">
+      <h5>Services</h5>
+      <a href="#services">PPC Advertising</a>
+      <a href="#services">Affiliate Marketing</a>
+      <a href="#services">Organic Growth</a>
+      <a href="#services">Consultancy</a>
+    </div>
+    <div class="foot-col">
+      <h5>Company</h5>
+      <a href="#approach">Approach</a>
+      <a href="#process">Process</a>
+      <a href="#company">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 BA Marketing, Inc. All rights reserved.</span>
+    <span>7345 W Sand Lake Road, Ste 210, Office 8159, Orlando, FL 32819</span>
+  </div>
+</footer>
+
+</body>
+</html>
